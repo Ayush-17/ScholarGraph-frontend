@@ -122,7 +122,7 @@ function App() {
     setLoading(true);
 
     try {
-      const response = await fetch('http://13.207.196.167:8000/api/run', {
+      const response = await fetch('http://13.207.196.167:8000', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
